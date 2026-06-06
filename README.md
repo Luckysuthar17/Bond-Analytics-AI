@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🏦 AI-Powered Bond Portfolio Analytics
 
 > **Live fixed income risk platform** — Duration · Convexity · Monte Carlo VaR · Nelson-Siegel Yield Curves · ML Models · Gamified Bond Risk Lab
@@ -239,4 +238,3 @@ MIT — free to use, modify, and distribute. Attribution appreciated.
 *Built with React + Claude AI · Fixed income analytics for everyone*
 =======
 # Bond-Analytics-AI
->>>>>>> 7345f4cc4234ee9c47bb53a96faebc54c187b9ad
