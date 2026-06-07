@@ -5,7 +5,6 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)](https://react.dev)
 [![Claude AI](https://img.shields.io/badge/Claude-Sonnet_4-orange?style=flat)](https://anthropic.com)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/yourusername/bond-analytics-ai?style=flat)](.)
 
 ---
 
